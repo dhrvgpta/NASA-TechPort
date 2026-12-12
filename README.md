@@ -4,15 +4,15 @@ Five interactive charts of the 16,897 projects in an export from NASA's TechPort
 
 ## The charts
 
-| File | What it shows |
+| Chart | What it shows |
 |---|---|
-| [`viz1_treemap.html`](viz1_treemap.html) | Projects by program, then by technology area |
-| [`viz2_temporal_bar.html`](viz2_temporal_bar.html) | Projects by the year they were last updated, for the 10 largest technology areas |
-| [`viz3_sunburst.html`](viz3_sunburst.html) | Projects by technology area, then by program |
-| [`viz4_heatmap.html`](viz4_heatmap.html) | Where programs and technology areas overlap, and where they don't |
-| [`viz5_ranked_programs.html`](viz5_ranked_programs.html) | The 20 programs with the most projects |
+| [`viz1_treemap.html`](https://guptadhruv-dev.github.io/nasa-techport-charts/viz1_treemap.html) | Projects by program, then by technology area |
+| [`viz2_temporal_bar.html`](https://guptadhruv-dev.github.io/nasa-techport-charts/viz2_temporal_bar.html) | Projects by the year they were last updated, for the 10 largest technology areas |
+| [`viz3_sunburst.html`](https://guptadhruv-dev.github.io/nasa-techport-charts/viz3_sunburst.html) | Projects by technology area, then by program |
+| [`viz4_heatmap.html`](https://guptadhruv-dev.github.io/nasa-techport-charts/viz4_heatmap.html) | Where programs and technology areas overlap, and where they don't |
+| [`viz5_ranked_programs.html`](https://guptadhruv-dev.github.io/nasa-techport-charts/viz5_ranked_programs.html) | The 20 programs with the most projects |
 
-GitHub shows these files as code. Download one and open it in a browser to use it.
+Click a file name to open the chart in your browser. They are a few megabytes each, so give them a moment.
 
 ## Good to know
 
