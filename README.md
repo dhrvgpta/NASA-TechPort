@@ -21,4 +21,4 @@ GitHub shows these files as code. Download one and open it in a browser to use i
 
 ## Run it yourself
 
-The analysis is in the [notebook](NASA%20TechPort%3A%20Visualizing%20NASA%27s%20Technology%20Development%20Portfolio.ipynb). You need `pandas`, `numpy` and `plotly`, plus a TechPort export saved as `NASA_TechPort.csv` next to it. The data file isn't included here.
+The analysis is in the [`techport_analysis.ipynb`](techport_analysis.ipynb). You need `pandas`, `numpy` and `plotly`, plus a TechPort export saved as `NASA_TechPort.csv` next to it. The data file isn't included here.
